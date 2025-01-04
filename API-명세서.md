@@ -2,7 +2,7 @@
 
 #### 토큰 발급 API
 **Endpoint**
-- ``GET /token``
+- ``POST /token``
 
 **Description**  
 유저가 서비스 이용시 사용할 토큰을 발급받는다. 해당 토큰은 이후 API 호출 시 대기열 검증에 사용된다.
@@ -17,7 +17,7 @@
 
 #### 대기열 상태 확인 API
 **Endpoint**
-- POST ```/token/status```
+- GET ```/token/status```
 
 **Description**  
 현재 대기열에서 유저의 상태를 확인한다. 실시간 대기열 정보(순서, 잔여 시간 등)를 제공한다.
