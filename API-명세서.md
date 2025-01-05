@@ -40,7 +40,7 @@ Response
 
 #### 예약 가능 날짜 조회 API
 **Endpoint**
-- GET ```/concert/available-dates```
+- GET ```/concert/available-dates/{concertId}```
 
 **Description**  
 예약 가능한 날짜 목록을 조회합니다.
