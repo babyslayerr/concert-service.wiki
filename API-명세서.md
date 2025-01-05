@@ -155,12 +155,12 @@ Response
 #### 잔액 조회 API
 
 **Endpoint**
-- GET ``/payment/balance``
+- GET ``/payment/balance/{userId}``
 
 **Description**  
 결제에 필요한 금액에 사용할 수 있는 잔액을 조회한다.
 
-**Request**
+**Request(PathVariable)**
 ```
 {
     userId : 1
