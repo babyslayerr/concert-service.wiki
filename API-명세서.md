@@ -61,18 +61,13 @@ availableDates: 예약 가능한 날짜 목록
 
 #### 예약 가능한 좌석 조회 API
 **Endpoint**
-- GET ```/concert/available-seats```
+- GET ```/concert/available-seats/{concertScheduleId}```
 
 **Description**
 특정 날짜의 예약 가능한 좌석 정보를 조회합니다.
 
 **Request**
 
-```
-{
-    concertId : 1
-}
-```
 
 - concertId : 콘서트 식별자
 
