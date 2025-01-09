@@ -31,7 +31,7 @@ Request
 Response
 ```
 {
-"estimatedWaitTime": 200
+"waitingCount": 50
 }
 ```
 
