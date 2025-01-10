@@ -1,5 +1,5 @@
 사용법 
-1. [url](https://editor.swagger.io/) 에 들어간다
+1. [swagger-editor](https://editor.swagger.io/) 에 들어간다
 2. 아래 코드를 복사에 붙여넣는다.
 
 
